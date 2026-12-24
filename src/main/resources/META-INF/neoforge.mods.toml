@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="borden_autopickup"
+version="1.0.0"
+displayName="Borden Auto Pickup"
+authors="BordenIce"
+description='''
+Automatically moves block drops into the breaking player's inventory.
+Any items that do not fit remain on the ground.
+'''
+
+[[dependencies.borden_autopickup]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.172,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.borden_autopickup]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
